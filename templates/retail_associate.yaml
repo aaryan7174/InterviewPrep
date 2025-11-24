@@ -1,0 +1,52 @@
+role: Retail Associate
+description: Interview for retail customer service positions
+categories:
+  - customer_service
+  - sales_skills
+  - problem_solving
+  - teamwork
+  - product_knowledge
+
+questions:
+  customer_service:
+    - "Tell me about a time you handled a difficult customer."
+    - "How do you ensure customer satisfaction?"
+    - "Describe your approach to greeting and assisting customers."
+    - "How do you handle customer complaints?"
+  
+  sales_skills:
+    - "How do you approach upselling or cross-selling?"
+    - "Tell me about a time you exceeded sales targets."
+    - "How do you build rapport with customers?"
+    - "Describe your sales process."
+  
+  problem_solving:
+    - "Tell me about a time you solved a problem at work."
+    - "How do you handle inventory discrepancies?"
+    - "Describe a situation where you had to think on your feet."
+    - "How do you handle multiple customers at once?"
+  
+  teamwork:
+    - "Tell me about a time you worked with a team."
+    - "How do you support your colleagues during busy periods?"
+    - "Describe a conflict you resolved with a coworker."
+    - "How do you contribute to a positive work environment?"
+  
+  product_knowledge:
+    - "How do you stay informed about product features?"
+    - "Tell me about a time you helped a customer find the right product."
+    - "How do you explain product benefits to customers?"
+    - "Describe your approach to learning about new products."
+
+follow_up_patterns:
+  - "What was the outcome?"
+  - "How did the customer respond?"
+  - "What did you learn from that experience?"
+  - "How would you handle that differently?"
+  - "Can you give me more details?"
+
+difficulty_levels:
+  - entry
+  - experienced
+
+

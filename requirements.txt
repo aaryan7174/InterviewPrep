@@ -1,0 +1,43 @@
+# Core Framework
+streamlit>=1.28.0
+
+# AI/LLM
+langchain>=0.1.0
+langchain-groq>=0.1.0
+
+# Vector Store
+chromadb>=0.4.0
+
+# Speech-to-Text
+openai-whisper>=20231117
+
+# Text-to-Speech (Optional - choose one or both)
+# elevenlabs>=0.2.0  # Uncomment if using ElevenLabs
+# TTS>=0.20.0  # Uncomment if using Coqui TTS
+
+# PDF Generation
+reportlab>=4.0.0
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# YAML Processing
+pyyaml>=6.0
+
+# HTTP Requests (for Hugging Face API, Deepgram, AssemblyAI)
+requests>=2.31.0
+
+# Audio Processing
+pyaudio>=0.2.14  # May require system dependencies on Linux/Mac
+numpy>=1.24.0
+
+# Streamlit Audio Recorder
+audio-recorder-streamlit>=0.0.8
+
+# OpenAI API (Optional - for OpenAI Whisper API)
+openai>=1.0.0
+
+# Hugging Face (Optional - for Hugging Face STT API)
+# transformers>=4.30.0  # Uncomment if using local Hugging Face models
+# torch>=2.0.0  # Uncomment if using local Hugging Face models
+whisper

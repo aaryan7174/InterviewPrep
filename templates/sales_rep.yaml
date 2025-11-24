@@ -1,0 +1,53 @@
+role: Sales Representative
+description: Interview for sales positions
+categories:
+  - prospecting
+  - relationship_building
+  - objection_handling
+  - closing
+  - product_knowledge
+
+questions:
+  prospecting:
+    - "How do you identify potential customers?"
+    - "Tell me about your approach to cold outreach."
+    - "How do you qualify leads?"
+    - "Describe your prospecting strategy."
+  
+  relationship_building:
+    - "How do you build trust with prospects?"
+    - "Tell me about a long-term client relationship you developed."
+    - "How do you maintain relationships after a sale?"
+    - "Describe your approach to networking."
+  
+  objection_handling:
+    - "Tell me about a time you handled a major objection."
+    - "How do you respond when a prospect says 'not interested'?"
+    - "Describe your approach to price objections."
+    - "How do you turn objections into opportunities?"
+  
+  closing:
+    - "Tell me about your biggest sale."
+    - "How do you recognize when a prospect is ready to buy?"
+    - "Describe your closing techniques."
+    - "How do you handle a prospect who's hesitant to commit?"
+  
+  product_knowledge:
+    - "How do you learn about new products or services?"
+    - "How do you match products to customer needs?"
+    - "Tell me about a time you successfully positioned a product."
+    - "How do you stay current with industry trends?"
+
+follow_up_patterns:
+  - "What was the result?"
+  - "How did you measure success?"
+  - "What techniques did you use?"
+  - "What would you do differently?"
+  - "Can you walk me through that process?"
+
+difficulty_levels:
+  - entry
+  - mid
+  - senior
+
+

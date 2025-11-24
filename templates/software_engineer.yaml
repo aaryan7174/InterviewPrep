@@ -1,0 +1,53 @@
+role: Software Engineer
+description: Technical interview for software engineering positions
+categories:
+  - technical_skills
+  - problem_solving
+  - system_design
+  - behavioral
+  - coding_practices
+
+questions:
+  technical_skills:
+    - "Tell me about your experience with [programming language/framework]."
+    - "How do you approach debugging a complex issue?"
+    - "Explain the difference between [concept A] and [concept B]."
+    - "What's your experience with version control systems?"
+  
+  problem_solving:
+    - "Describe a challenging technical problem you solved."
+    - "How do you approach learning a new technology?"
+    - "Walk me through your problem-solving process."
+    - "Tell me about a time you had to optimize code for performance."
+  
+  system_design:
+    - "How would you design a [system type]?"
+    - "Explain scalability considerations for a web application."
+    - "Describe your experience with database design."
+    - "How do you handle system failures and error recovery?"
+  
+  behavioral:
+    - "Tell me about a time you worked on a team project."
+    - "How do you handle conflicting technical opinions?"
+    - "Describe a situation where you had to meet a tight deadline."
+    - "Tell me about a time you mentored a junior developer."
+  
+  coding_practices:
+    - "What's your approach to code reviews?"
+    - "How do you ensure code quality?"
+    - "Explain your testing strategy."
+    - "How do you balance technical debt with feature development?"
+
+follow_up_patterns:
+  - "Can you elaborate on that?"
+  - "What were the specific challenges you faced?"
+  - "How did you measure success?"
+  - "What would you do differently?"
+  - "Can you provide a concrete example?"
+
+difficulty_levels:
+  - junior
+  - mid
+  - senior
+
+

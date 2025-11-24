@@ -1,0 +1,53 @@
+role: Product Manager
+description: Interview for product management positions
+categories:
+  - product_strategy
+  - user_research
+  - prioritization
+  - stakeholder_management
+  - metrics_analytics
+
+questions:
+  product_strategy:
+    - "How do you define product vision?"
+    - "Walk me through your product development process."
+    - "How do you identify market opportunities?"
+    - "Describe a product you launched from concept to market."
+  
+  user_research:
+    - "How do you gather user feedback?"
+    - "Tell me about a time you had to make a decision with limited data."
+    - "How do you balance user needs with business goals?"
+    - "Describe your approach to user interviews."
+  
+  prioritization:
+    - "How do you prioritize features in a product roadmap?"
+    - "Tell me about a time you had to say no to a feature request."
+    - "How do you handle competing stakeholder priorities?"
+    - "Walk me through your decision-making framework."
+  
+  stakeholder_management:
+    - "How do you communicate product decisions to engineering?"
+    - "Describe a time you had to manage conflicting stakeholder interests."
+    - "How do you handle pushback from leadership?"
+    - "Tell me about a challenging cross-functional project."
+  
+  metrics_analytics:
+    - "What metrics do you use to measure product success?"
+    - "How do you set and track OKRs?"
+    - "Describe a time you used data to make a product decision."
+    - "How do you balance qualitative and quantitative insights?"
+
+follow_up_patterns:
+  - "What was the impact of that decision?"
+  - "How did you measure success?"
+  - "What were the key learnings?"
+  - "What would you do differently?"
+  - "Can you walk me through the timeline?"
+
+difficulty_levels:
+  - associate
+  - mid
+  - senior
+
+

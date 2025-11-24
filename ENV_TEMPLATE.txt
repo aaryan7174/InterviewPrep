@@ -1,0 +1,49 @@
+# Environment Variables Template
+# Copy this file to .env and fill in your API keys
+
+# Groq API Configuration (REQUIRED)
+GROQ_API_KEY=your_groq_api_key_here
+
+# Groq Model Selection (optional - defaults to llama-3.3-70b-versatile)
+# Available models:
+#   - llama-3.3-70b-versatile (RECOMMENDED: Latest, best balance of quality and speed)
+#   - mixtral-8x7b-32768 (Excellent for complex reasoning, longer context)
+#   - llama-3.1-8b-instant (Faster, lighter, good for quick responses)
+#   - llama-3.2-3b-preview (Lightweight option)
+GROQ_MODEL=llama-3.3-70b-versatile
+
+# Groq Model Parameters (optional)
+GROQ_TEMPERATURE=0.7  # 0.0-1.0 (lower = more focused, higher = more creative)
+GROQ_MAX_TOKENS=1024  # Maximum response length
+
+# ElevenLabs API Configuration (optional, for TTS)
+ELEVENLABS_API_KEY=your_elevenlabs_api_key_here
+ELEVENLABS_VOICE_ID=your_voice_id_here
+
+# OpenAI API (optional, for Whisper cloud - RECOMMENDED for reliable transcription)
+# Get your API key at: https://platform.openai.com/api-keys
+# This is the most reliable option for speech-to-text
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Hugging Face API Configuration (optional, for better rate limits)
+# Get your free API key at: https://huggingface.co/settings/tokens
+HUGGINGFACE_API_KEY=your_huggingface_api_key_here
+
+# Deepgram API Configuration (RECOMMENDED - FREE tier, very reliable)
+# Get your free API key at: https://console.deepgram.com/
+# Free tier: 12,000 minutes/month
+DEEPGRAM_API_KEY=your_deepgram_api_key_here
+
+# AssemblyAI API Configuration (optional - FREE tier available)
+# Get your free API key at: https://www.assemblyai.com/
+# Free tier: 5 hours/month
+ASSEMBLYAI_API_KEY=your_assemblyai_api_key_here
+
+# ChromaDB Configuration
+CHROMA_PERSIST_DIRECTORY=./memory/chroma_store
+
+# Application Settings
+DEBUG=False
+MAX_INTERVIEW_DURATION_MINUTES=60
+LANGUAGE=en
+
